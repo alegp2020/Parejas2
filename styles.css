@@ -1,14 +1,14 @@
 body {
     margin: 0;
     padding: 0;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Playwrite', sans-serif;
     background-color:#F8FAFC;
     color:#F8FAFC;
 }
 
 
 header{
-    background-color:#0F172A;
+    background-color:#0f172a8c;
     color: #F8FAFC;
     text-align: center;
     justify-content: center;
@@ -18,7 +18,7 @@ header{
 nav{
     display:flex;
     flex-direction: row;
-    gap: 20px;
+    gap: 25px;
     align-items: center;
     justify-content: space-between;
     flex: wrap;
@@ -79,7 +79,7 @@ nav a:hover {
 
 @keyframes aparecer {
 from { opacity: 0; }
-to { opacity: 1; }
+to { opacity: 0.25; }
 }
 
 .home h1 {
